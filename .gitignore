@@ -1,0 +1,60 @@
+# IDE & editor
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build output (.NET)
+bin/
+obj/
+out/
+publish/
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+
+# Rider
+**/.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# SQLite local DB
+*.sqlite
+*.sqlite3
+barbershop.db
+barbershop.db-shm
+barbershop.db-wal
+app.db
+app.db-shm
+app.db-wal
+
+# Logs / temp
+*.log
+*.tmp
+
+# Local config / secrets
+appsettings.Local.json
+appsettings.*.Local.json
+*.pfx
+.env
+.env.*
+
+# MSSQL local DBs (LocalDB)
+*.mdf
+*.ldf
+
+# User-specific Office temps
+~$*
+# Сборочный артефакт ПЗ — собирается локально через docs/build-docx.sh
+DIPLOM_*.docx
+
+# Build artifacts ВКР docx
+build/
+docs/__pycache__/
