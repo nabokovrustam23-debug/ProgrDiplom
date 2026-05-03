@@ -1,0 +1,20 @@
+{
+  "productName": "Doors And Treasures",
+  "identifier": "com.pake.doorsandtreasures",
+  "version": "3.11.4",
+  "app": {
+    "withGlobalTauri": true,
+    "trayIcon": {
+      "iconPath": "png/doorsandtreasures_256.ico",
+      "iconAsTemplate": false,
+      "id": "pake-tray"
+    },
+    "security": {
+      "headers": {},
+      "csp": null
+    }
+  },
+  "build": {
+    "frontendDist": "../dist"
+  }
+}
