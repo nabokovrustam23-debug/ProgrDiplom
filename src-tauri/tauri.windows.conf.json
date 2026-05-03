@@ -1,0 +1,15 @@
+{
+  "bundle": {
+    "icon": ["png/doorsandtreasures_256.ico", "png/doorsandtreasures_32.ico"],
+    "active": true,
+    "resources": ["png/doorsandtreasures_32.ico"],
+    "targets": ["msi"],
+    "windows": {
+      "digestAlgorithm": "sha256",
+      "wix": {
+        "language": ["en-US"],
+        "template": "assets/main.wxs"
+      }
+    }
+  }
+}

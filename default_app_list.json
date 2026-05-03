@@ -1,0 +1,14 @@
+[
+  {
+    "name": "doorsandtreasures",
+    "title": "Doors And Treasures",
+    "name_zh": "Doors And Treasures",
+    "url": "https://www.doors-treasures.com/",
+    "icon": "",
+    "new_window": true,
+    "incognito": false,
+    "width": 1280,
+    "height": 800,
+    "inject": ["custom/custom.css", "custom/custom.js"]
+  }
+]
